@@ -1,0 +1,6 @@
+ch = input("Enter a alphabet: ")
+
+if (ch >= 'A' and ch <= 'Z') or (ch >= 'a' and ch <= 'z'):
+    print("It is an alphabet")
+else:
+    print("It is not an alphabet")
